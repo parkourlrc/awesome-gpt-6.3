@@ -186,6 +186,8 @@ The case posts mostly ship a video and a prompt. These repositories go further a
 
 Send a PR with: the link, one sentence on what it adds, the publication date, and whether the source is first-party. Inclusion criteria: directly about GPT-6.3 Astra; primary sources first; working link; no marketing landing pages, no gated PDFs with no public abstract, no duplicate entries. Newer versions of an already-listed resource replace the old entry rather than stacking.
 
+For creator works, send the original post, one sentence on what it shows, the tools the author says they used, and the code repository if one exists. Works without an openable post or video link are not added.
+
 ## License
 
 [CC0-1.0](LICENSE) — public domain.
