@@ -97,7 +97,7 @@ Three changes define the release. It takes audio in directly as tokens and reads
 
 ## Creator works
 
-Thirty-one works posted publicly on X in the first three days after launch, with the author's own video and, where published, the code. The Stack column is what the author said they used, not an inference. X links open in a browser and may ask you to sign in; the MP4 links are the author's uploads on X.
+32 works posted publicly on X in the first three days after launch, with the author's own video and, where published, the code. The Stack column is what the author said they used, not an inference. X links open in a browser and may ask you to sign in; the MP4 links are the author's uploads on X.
 
 | Work | Creator | What it shows | Stack | Links |
 |---|---|---|---|---|
