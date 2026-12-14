@@ -97,10 +97,11 @@ GPT-6.3 Astra 是 OpenAI 当前的旗舰推理模型，在 ChatGPT、Codex 和 A
 
 ## 创作者作品
 
-发布后三天里 X 上公开的 30 个作品，附作者原视频，以及作者公开的代码。“用了什么”一列按作者自述，不是推测。X 链接在浏览器里打开，可能需要登录；MP4 是作者在 X 上的原视频。
+发布后三天里 X 上公开的 31 个作品，附作者原视频，以及作者公开的代码。“用了什么”一列按作者自述，不是推测。X 链接在浏览器里打开，可能需要登录；MP4 是作者在 X 上的原视频。
 
 | 作品 | 作者 | 内容 | 用了什么 | 链接 |
 |---|---|---|---|---|
+| [发布宣传片，模型自己做的](https://x.com/OpenAI/status/2131466959531442389) | [@OpenAI](https://x.com/OpenAI) | OpenAI 官方的发布片，官方称整片由 Astra 完成；目前没有公开的制作过程说明。 | 文本到视频流程 | [原帖](https://x.com/OpenAI/status/2131466959531442389) · [视频 MP4](https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1920x1080/1-DO9Bta6hp_8Dem.mp4) |
 | [用 Blender 重建旧金山 Sutro Baths](https://x.com/sharifshameem/status/2131470229683548483) | [@sharifshameem](https://x.com/sharifshameem) | 1966 年被烧毁的旧金山 Sutro 海水浴场，被重建成 Blender 场景，输出 60 秒 4K 穿行动画；只给了两次提示，一次重建、一次迭代到照片级。 | Blender | [原帖](https://x.com/sharifshameem/status/2131470229683548483) · [视频 MP4](https://video.twimg.com/amplify_video/2131468268355637248/vid/avc1/3840x2160/vb9_BpydymmBVX1I.mp4) |
 | [用 Blender 重建水晶宫](https://x.com/Dimillian/status/2131468152685121921) | [@Dimillian](https://x.com/Dimillian) | 1936 年毁于火灾的伦敦水晶宫，按历史图纸和老照片重建并渲染。 | Blender | [原帖](https://x.com/Dimillian/status/2131468152685121921) · [视频 MP4](https://video.twimg.com/amplify_video/2131286426536792064/vid/avc1/3840x1608/dYgVMHcPYODKeDGC.mp4) |
 | [Unreal、fal 与 Blender 做的短片](https://x.com/xikhar/status/2131710174582960467) | [@xikhar](https://x.com/xikhar) | 发布周里把视觉上限拉满的一条：12 小时，Unreal 打底，fal 和 Blender 补素材。 | Unreal Engine, fal, Blender | [原帖](https://x.com/xikhar/status/2131710174582960467) · [视频 MP4](https://video.twimg.com/amplify_video/2131709398519336960/vid/avc1/1920x1080/Ft0wmp2EpYnzIVfR.mp4) |
