@@ -4,7 +4,7 @@ GPT-6.3 Astra 相关资源合集：官方文档、接入教程、提示词写法
 
 **English**: [README.md](README.md)
 
-收录截止 2026-12-12。价格、额度和产品行为变动快，进生产前请回官方页面复核。标注“厂商”的分数是 OpenAI 自报；独立评测单独注明。
+收录截止 2026-12-14。价格、额度和产品行为变动快，进生产前请回官方页面复核。标注“厂商”的分数是 OpenAI 自报；独立评测单独注明。
 
 ## 目录
 
@@ -16,6 +16,7 @@ GPT-6.3 Astra 相关资源合集：官方文档、接入教程、提示词写法
 - [工具与 SDK](#工具与-sdk)
 - [提示词](#提示词)
 - [案例与实测](#案例与实测)
+- [创作者作品](#创作者作品)
 - [文章与评测](#文章与评测)
 - [基准测试](#基准测试)
 - [与 GPT-6.2 Astra 的区别](#与-gpt-62-astra-的区别)
@@ -93,6 +94,62 @@ GPT-6.3 Astra 是 OpenAI 当前的旗舰推理模型，在 ChatGPT、Codex 和 A
 - [Latent Space 发布速览](https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07)：把 3D 渲染、持久模式和单任务成本压缩成一页。
 - [36kr 发布报道](https://36kr.com/p/4108533341095683)：中文视角的发布解读，提到那条宣传片本身由 Astra 制作。
 - [Android Authority 报道](https://www.androidauthority.com/gpt-6-3-astra-3745840/)：解释“声音当 token”和多帧视频编码，以及网页设计盲评约八成的偏好结果。
+
+## 创作者作品
+
+发布后三天里 X 上公开的 30 个作品，附作者原视频，以及作者公开的代码。“用了什么”一列按作者自述，不是推测。X 链接在浏览器里打开，可能需要登录；MP4 是作者在 X 上的原视频。
+
+| 作品 | 作者 | 内容 | 用了什么 | 链接 |
+|---|---|---|---|---|
+| [用 Blender 重建旧金山 Sutro Baths](https://x.com/sharifshameem/status/2131470229683548483) | [@sharifshameem](https://x.com/sharifshameem) | 1966 年被烧毁的旧金山 Sutro 海水浴场，被重建成 Blender 场景，输出 60 秒 4K 穿行动画；只给了两次提示，一次重建、一次迭代到照片级。 | Blender | [原帖](https://x.com/sharifshameem/status/2131470229683548483) · [视频 MP4](https://video.twimg.com/amplify_video/2131468268355637248/vid/avc1/3840x2160/vb9_BpydymmBVX1I.mp4) |
+| [用 Blender 重建水晶宫](https://x.com/Dimillian/status/2131468152685121921) | [@Dimillian](https://x.com/Dimillian) | 1936 年毁于火灾的伦敦水晶宫，按历史图纸和老照片重建并渲染。 | Blender | [原帖](https://x.com/Dimillian/status/2131468152685121921) · [视频 MP4](https://video.twimg.com/amplify_video/2131286426536792064/vid/avc1/3840x1608/dYgVMHcPYODKeDGC.mp4) |
+| [Unreal、fal 与 Blender 做的短片](https://x.com/xikhar/status/2131710174582960467) | [@xikhar](https://x.com/xikhar) | 发布周里把视觉上限拉满的一条：12 小时，Unreal 打底，fal 和 Blender 补素材。 | Unreal Engine, fal, Blender | [原帖](https://x.com/xikhar/status/2131710174582960467) · [视频 MP4](https://video.twimg.com/amplify_video/2131709398519336960/vid/avc1/1920x1080/Ft0wmp2EpYnzIVfR.mp4) |
+| [把云散射论文变成体积云场景](https://x.com/OdinLovis/status/2131825651758125216) | [@OdinLovis](https://x.com/OdinLovis) | 让 Astra 读云的散射论文，直接写出一个 WebGL 2 体积云场景：程序化云团、流动气流、实时光照。 | WebGL 2 | [原帖](https://x.com/OdinLovis/status/2131825651758125216) · [视频 MP4](https://video.twimg.com/amplify_video/2131825545273057280/vid/avc1/1920x1080/FFGMb35UvlYeUb5M.mp4) · [代码](https://github.com/lovisdotio/cloud-lab) |
+| [630 套可复用的 C++ 视频风格](https://x.com/petergostev/status/2131482853779349679) | [@petergostev](https://x.com/petergostev) | 630 种风格 + 15 支长片的 C++ 代码库，换个场景就能复用同一套观感。 | C++ | [原帖](https://x.com/petergostev/status/2131482853779349679) · [视频 MP4](https://video.twimg.com/amplify_video/2131482538837188608/vid/avc1/3014x1714/1NpaA7G2yeU83O9x.mp4) · [代码](https://github.com/petergpt/cpp-3d-styles) |
+| [51 分钟写出一部科幻短片](https://x.com/RezAIT00/status/2131537596882825381) | [@RezAIT00](https://x.com/RezAIT00) | 一次会话写完的科幻短片，提示词和 Agent 的工作记录一起开源。 | Code | [原帖](https://x.com/RezAIT00/status/2131537596882825381) · [视频 MP4](https://video.twimg.com/amplify_video/2131536406421889024/vid/avc1/1080x1350/f7X2j1Ev3CZVyOpA.mp4) · [代码](https://github.com/RezAIT00/agent-demos) |
+| [凯拉萨神庙的开凿过程复原](https://x.com/sansynx/status/2131654174882632118) | [@sansynx](https://x.com/sansynx) | 把埃洛拉凯拉萨神庙“怎么从山体里凿出来”做成可播放的三维推演，1200 年前的石匠工序可视化。 | Three.js | [原帖](https://x.com/sansynx/status/2131654174882632118) · [视频 MP4]() · [代码](https://github.com/sansynx/elloracaves) |
+| [19 个镜头、3240 万面的 C++ 影片](https://x.com/studio_yebisu/status/2131579293029597259) | [@studio_yebisu](https://x.com/studio_yebisu) | 零实拍素材：19 个镜头、约 3240 万个面，生成耗时约 67 分钟。 | C++ | [原帖](https://x.com/studio_yebisu/status/2131579293029597259) · [视频 MP4](https://video.twimg.com/amplify_video/2131579184141185025/vid/avc1/2160x1080/eoEhFojsTU3dKFTz.mp4) |
+| [64 KiB 的 ARM 汇编 demo](https://x.com/0x00B1/status/2131492760255369600) | [@0x00B1](https://x.com/0x00B1) | 整段音画塞进 64 KiB，用 ARM 汇编写成，典型 demoscene 规格。 | ARM assembly | [原帖](https://x.com/0x00B1/status/2131492760255369600) · [视频 MP4](https://video.twimg.com/amplify_video/2131492364266934272/vid/avc1/1280x720/tWWuEd9G7dle1fpm.mp4) |
+| [一句提示词做出拆楼游戏](https://x.com/mattshumer_/status/2131474253505573013) | [@mattshumer_](https://x.com/mattshumer_) | 在浏览器里撞楼、看建筑逐块散架，帖子里直接可玩。 | Browser game | [原帖](https://x.com/mattshumer_/status/2131474253505573013) · [视频 MP4](https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/3022x1586/ECSwMM4SeIe6iOCj.mp4) |
+| [LINEA GT：跑 24 小时做出来的赛车游戏](https://x.com/skirano/status/2131468244158726622) | [@skirano](https://x.com/skirano) | 车库、赛道、驾驶物理全从零写，靠一次持久模式长跑完成。 | Three.js | [原帖](https://x.com/skirano/status/2131468244158726622) · [视频 MP4](https://video.twimg.com/amplify_video/2131466621113769984/vid/avc1/1920x1080/mnrflVR_DNvLtxnz.mp4) |
+| [50 分钟做出一个可玩的游戏](https://x.com/TokenGremlin/status/2131546330287784256) | [@TokenGremlin](https://x.com/TokenGremlin) | 一次 50 分钟的运行就产出可玩的三维游戏。 | Code | [原帖](https://x.com/TokenGremlin/status/2131546330287784256) · [视频 MP4](https://video.twimg.com/amplify_video/2131546136460537856/vid/avc1/2560x1440/43aRn2v3iO0OF-wc.mp4) |
+| [Slopwater：水下探索游戏](https://x.com/theo/status/2131472985521607127) | [@theo](https://x.com/theo) | 水下探索类三维游戏，作者的原话是“比 demo 多一个游戏循环”。 | Three.js | [原帖](https://x.com/theo/status/2131472985521607127) · [视频 MP4](https://video.twimg.com/amplify_video/2131472570616872960/vid/avc1/1920x1080/_X_8zK0qo-8kqpOy.mp4) |
+| [把《星际穿越》对接片段做成游戏](https://x.com/looper_in_time/status/2132028190524621077) | [@looper_in_time](https://x.com/looper_in_time) | 把空间站对接那段变成可操作的游戏，镜头语言照搬原片。 | Three.js | [原帖](https://x.com/looper_in_time/status/2132028190524621077) · [视频 MP4](https://video.twimg.com/amplify_video/2132027709135966208/vid/avc1/1920x1080/iFeQz78MbRGXrM0s.mp4) · [代码](https://github.com/sepehr071/interstellar-tars) |
+| [20 分钟做出海盗对轰](https://x.com/akakuma0219/status/2131561938668945746) | [@akakuma0219](https://x.com/akakuma0219) | 一句“做海盗船对轰”，20 分钟出可玩版本。 | Code | [原帖](https://x.com/akakuma0219/status/2131561938668945746) · [视频 MP4](https://video.twimg.com/amplify_video/2131561086994497536/vid/avc1/1920x1080/PLa35cPTzqdT3lbd.mp4) |
+| [Skyfire Descent：代码写出的龙背飞行](https://x.com/GrandVisionsAI/status/2131410478731530256) | [@GrandVisionsAI](https://x.com/GrandVisionsAI) | 两分钟骑龙穿越悬崖皇城，配乐与龙吼都有；作者明说是为了压过另一个模型的产出。 | Three.js | [原帖](https://x.com/GrandVisionsAI/status/2131410478731530256) · [视频 MP4](https://video.twimg.com/amplify_video/2131410171557548032/vid/avc1/3840x2160/hP8Xtf55hdx8LOx3.mp4) · [代码](https://github.com/grandvisionsai/Skyfire-Descent) |
+| [给进球片段自动加箭头和解说](https://x.com/TheMoustafa_/status/2131471102853722370) | [@TheMoustafa_](https://x.com/TheMoustafa_) | 给一段进球视频，模型自己定位球员、逐帧画传球箭头，再写解说词。 | video_read, audio in | [原帖](https://x.com/TheMoustafa_/status/2131471102853722370) · [视频 MP4](https://video.twimg.com/amplify_video/2131468514510901248/vid/avc1/2160x1080/LLbJheHKu5Jqv2dP.mp4) |
+| [一段录音变成逐音吉他教学](https://x.com/gakonst/status/2131513729556815971) | [@gakonst](https://x.com/gakonst) | 只听音频，就把 Hendrix《Little Wing》拆成逐音谱和指法核对。 | Audio in | [原帖](https://x.com/gakonst/status/2131513729556815971) · [视频 MP4](https://video.twimg.com/amplify_video/2131513622597890048/vid/avc1/1920x1080/hXHN6crTBfiZrBbw.mp4) |
+| [40 分钟内做出 Three.js 场景](https://x.com/norio/status/2131707015533871262) | [@norio](https://x.com/norio) | 晚饭前发一句提示，吃完回来场景已经做完，跑的是 max 档。 | Three.js, max effort | [原帖](https://x.com/norio/status/2131707015533871262) · [视频 MP4](https://video.twimg.com/amplify_video/2131705034618687488/vid/avc1/1920x1080/FhoRIlmLBWhXcTNN.mp4) |
+| [复刻电影名场面](https://x.com/filicroval/status/2131738485178486833) | [@filicroval](https://x.com/filicroval) | 影史名场面不是剪出来的，是用代码重建的。 | Code | [原帖](https://x.com/filicroval/status/2131738485178486833) · [视频 MP4](https://video.twimg.com/amplify_video/2131736495778054144/vid/avc1/1920x2160/TBw9h2zne5xJ6al8.mp4) |
+| [故意做一条最“AI 味”的视频](https://x.com/MatthewBerman/status/2131483662709592168) | [@MatthewBerman](https://x.com/MatthewBerman) | 一句“做一条最像 AI 垃圾的视频”，产出 60 秒竖版成片，用来测模型的默认审美。 | Video out via agent | [原帖](https://x.com/MatthewBerman/status/2131483662709592168) · [视频 MP4](https://video.twimg.com/amplify_video/2131483325835694080/vid/avc1/1080x1920/5cHKICPQ-2_9VP92.mp4) |
+| [格斗游戏录像自动变解说](https://x.com/gamemangaanime/status/2131524861654876578) | [@gamemangaanime](https://x.com/gamemangaanime) | 上传一局《街霸 6》，模型逐段报招式、讲局势，输出解说视频。 | video_read | [原帖](https://x.com/gamemangaanime/status/2131524861654876578) · [视频 MP4](https://video.twimg.com/amplify_video/2131524507374694400/vid/avc1/1366x768/ix_ebtEGn65D6UIt.mp4) |
+| [爆款中国宣传片《China》，代码开源](https://x.com/leaf_sanren/status/2129569045469077869) | [@leaf_sanren](https://x.com/leaf_sanren) | 全网刷屏的三分钟《China》宣传片，代码、提示词、工作记录和流程全部开源，可换自己的 Agent 复刻。 | Code, Claude Code | [原帖](https://x.com/leaf_sanren/status/2129569045469077869) · [视频 MP4](https://video.twimg.com/amplify_video/2129561412754399232/vid/avc1/1280x1440/vwba8w1Pa-TkLVa-.mp4) · [代码](https://github.com/zahT3/china) |
+| [浏览器里的全局光照 demo](https://x.com/Dimillian/status/2131676819099361417) | [@Dimillian](https://x.com/Dimillian) | 从零写的全局光照场景，浏览器里直接跑，可以自由走动看反射和阴影。 | WebGL | [原帖](https://x.com/Dimillian/status/2131676819099361417) · [视频 MP4](https://video.twimg.com/amplify_video/2131676259318939648/vid/avc1/3840x2160/z8vNYd89lhydwT0X.mp4) |
+| [47 层 Live2D 头部跟随](https://x.com/misakagogogo/status/2131961229275197692) | [@misakagogogo](https://x.com/misakagogogo) | 一张插画拆成 47 层，在浏览器里跟着真人转头、眨眼。 | TypeScript, WebGL 2 | [原帖](https://x.com/misakagogogo/status/2131961229275197692) · [视频 MP4](https://video.twimg.com/amplify_video/2131961162371862528/vid/avc1/1920x1080/vyIDTBOrOu6LkbR3.mp4) · [代码](https://github.com/Misakago/langcore-live2d-studio) |
+| [把 Astra 接进 AITuber OnAir](https://x.com/shinshin86/status/2131737080695038346) | [@shinshin86](https://x.com/shinshin86) | 开源虚拟主播工具包直接支持该模型，填入 API key 后在模型列表里选中即可对话。 | TypeScript | [原帖](https://x.com/shinshin86/status/2131737080695038346) · [视频 MP4](https://video.twimg.com/amplify_video/2131664041760456704/vid/avc1/1600x900/iFoXuctA462qjxwg.mp4) · [代码](https://github.com/shinshin86/aituber-onair) |
+| [把《桃花源记》做成三维场景](https://x.com/dotey/status/2131909617349480880) | [@dotey](https://x.com/dotey) | 把古文做成可漫游的三维场景，反复迭代补细节，比如落英缤纷。 | Three.js | [原帖](https://x.com/dotey/status/2131909617349480880) · [视频 MP4](https://video.twimg.com/amplify_video/2131908161095221248/vid/avc1/1920x1080/h5GRyrENOmZLEkda.mp4) · [代码](https://github.com/JimLiu/taohuayuan) |
+| [把《清明上河图》做成可行走的世界](https://x.com/Khazix0918/status/2131535183144996911) | [@Khazix0918](https://x.com/Khazix0918) | 三小时把宋代长卷做成三维世界，靠持久模式持续加细节。 | Three.js, persistent mode | [原帖](https://x.com/Khazix0918/status/2131535183144996911) · [视频 MP4](https://video.twimg.com/amplify_video/2131534807645696000/vid/avc1/1920x1080/X2jIO9WWFS9pwAxa.mp4) |
+| [用平面像素图做出保时捷 930](https://x.com/dwhitedesign/status/2131530777359700018) | [@dwhitedesign](https://x.com/dwhitedesign) | 四张像素视图叠成可旋转的伪 3D 跑车，配套一个可复用的 Agent skill。 | Agent skill | [原帖](https://x.com/dwhitedesign/status/2131530777359700018) · [视频 MP4](https://video.twimg.com/amplify_video/2131530638335295488/vid/avc1/1920x1080/11wgKwyiU51QbgQh.mp4) · [代码](https://github.com/danielwh2/sprite-stacking) |
+| [给索尼墨水屏补一个 macOS SDK](https://x.com/eta1ia/status/2131648736870998517) | [@eta1ia](https://x.com/eta1ia) | 索尼 ELF-MN1 只有 Windows 驱动，作者让模型补出 macOS SDK 并开源。 | Code | [原帖](https://x.com/eta1ia/status/2131648736870998517) · [视频 MP4](https://video.twimg.com/amplify_video/2131648481697861632/vid/avc1/1080x1920/u_PSG4yru7TNc6cU.mp4) · [代码](https://github.com/aRySt0cat/elf-mn1-mac-sdk) |
+| [从 YouTube 独奏视频生成吉他谱](https://x.com/swaglord__420/status/2131934513991495809) | [@swaglord__420](https://x.com/swaglord__420) | 把应用的决策模型换成 Astra，现在能把独奏视频对成同步六线谱，并做指法可视校验。 | Code | [原帖](https://x.com/swaglord__420/status/2131934513991495809) · [视频 MP4](https://video.twimg.com/amplify_video/2131934114488229888/vid/avc1/1080x1350/W48yNB5oOWk-D1xU.mp4) · [代码](https://github.com/robinnnnn/yt-guitar-tabs) |
+
+### 可运行的代码仓库
+
+多数案例只发视频和提示词；下面这些仓库把代码也放了出来，可以直接复刻。
+
+- [lovisdotio/cloud-lab](https://github.com/lovisdotio/cloud-lab): 论文级体积云的完整 WebGL 2 实现，575 星。
+- [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles): 630 套 C++ 视频风格和 15 支长片，都带源码，1,384 星。
+- [RezAIT00/agent-demos](https://github.com/RezAIT00/agent-demos): 固定提示词 + 多个模型的产出对照，含那支 51 分钟短片，365 星。
+- [zahT3/china](https://github.com/zahT3/china): 《China》宣传片的代码、提示词、工作记录与流程，521 星。
+- [danielwh2/sprite-stacking](https://github.com/danielwh2/sprite-stacking): 把四张像素视图加成可旋转伪 3D 精灵的 Agent skill，2,345 星。
+- [JimLiu/taohuayuan](https://github.com/JimLiu/taohuayuan): 《桃花源记》三维场景的可运行工程，151 星。
+- [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio): 47 层 Live2D 工作台，AGPL-3.0，商用前先看许可，3,148 星。
+- [shinshin86/aituber-onair](https://github.com/shinshin86/aituber-onair): AI 虚拟主播的 TypeScript 工具包，已接好该模型，380 星。
+- [robinnnnn/yt-guitar-tabs](https://github.com/robinnnnn/yt-guitar-tabs): 独奏视频同步六线谱，带指法可视校验，132 星。
+- [sansynx/elloracaves](https://github.com/sansynx/elloracaves): 凯拉萨神庙开凿过程的推演场景。
+- [grandvisionsai/Skyfire-Descent](https://github.com/grandvisionsai/Skyfire-Descent): 两分钟龙背穿城的 three.js 工程。
+- [sepehr071/interstellar-tars](https://github.com/sepehr071/interstellar-tars): 《星际穿越》对接段落的可玩 three.js 游戏。
+- [aRySt0cat/elf-mn1-mac-sdk](https://github.com/aRySt0cat/elf-mn1-mac-sdk): 索尼 ELF-MN1 墨水屏的 macOS SDK。
 
 ## 文章与评测
 
